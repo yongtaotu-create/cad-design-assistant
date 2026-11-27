@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tarch-background-print",
+  "version": "1.1.0",
+  "description": "原版天正 DWG 隔离后台打印与 PDF 合并检查。需要本机 AutoCAD、天正和执行环境。",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "onboardingSkill": "./skills/setup/SKILL.md",
+      "interface": {
+        "displayName": "天正后台打印",
+        "shortDescription": "原版天正图纸隔离后台打印、按图号合并 PDF",
+        "longDescription": "通过核对过的图框清单，在独立隔离后台打印原版 DWG，再按实际图号合并检查 PDF。需要兼容的 Windows、AutoCAD、天正和本机执行环境。",
+        "developerName": "个人工具",
+        "category": "Productivity",
+        "capabilities": [
+          "原版天正后台打印",
+          "图号排序",
+          "PDF 合并检查"
+        ],
+        "defaultPrompt": [
+          "把指定目录的天正原版图纸在后台打印成 PDF，按实际图号合并放到桌面。"
+        ],
+        "brandColor": "#137C66",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

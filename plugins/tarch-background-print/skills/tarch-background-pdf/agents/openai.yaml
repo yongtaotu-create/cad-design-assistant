@@ -1,0 +1,6 @@
+interface:
+  display_name: "天正后台打印"
+  short_description: "用独立后台天正打印原版图纸，核对实际图号、合并 PDF 并交付桌面"
+  default_prompt: "使用 $tarch-background-pdf，把指定目录的天正原版图纸在隔离后台按实际图号打印并合并 PDF 放到桌面。"
+policy:
+  allow_implicit_invocation: true

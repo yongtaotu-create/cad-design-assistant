@@ -1,0 +1,31 @@
+# Python 缓存与运行产物
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+runtime/
+
+# 打印插件二进制依赖（过大，已归档至 Google Drive）
+plugins/tarch-background-print/skills/tarch-background-pdf/vendor/
+
+# CAD 项目图纸、公司模板、本机配置与运行日志（不入代码仓）
+*.dwg
+*.dwt
+*.dxf
+*.bak
+*.ctb
+*.stb
+*.shx
+*.pdf
+*.log
+.cad-assistant/
+device-config/
+validation/
+*.tmp
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

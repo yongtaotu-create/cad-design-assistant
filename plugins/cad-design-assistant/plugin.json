@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "yongtaotu@gmail.com",
+    "name": "图韬孜"
+  },
+  "description": "跨项目 CAD 工作流、原生天正标注及经过验证的本机工具。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "检查这台电脑的 CAD 设计助手环境，告诉我哪些工具可以使用。",
+          "为这个新项目建立 CAD 工作目录，先核对原图、资料、单位与待确认项。",
+          "检查这次 CAD 修改影响哪些视图，并保存可恢复的新版本。"
+        ],
+        "developerName": "图韬孜",
+        "displayName": "CAD 设计助手",
+        "logo": "./assets/icon.svg",
+        "longDescription": "复用本机 CAD 与天正工具，按项目管理输入、视图、检查点和验证记录。包含原生标注、基础几何及局部排布工具；需要目标电脑的 CAD、天正与 Python。未提供任意构件自动投影或完整工程自动验算。",
+        "shortDescription": "跨项目绘图、局部修改与验证"
+      }
+    }
+  },
+  "name": "cad-design-assistant",
+  "version": "0.3.4"
+}

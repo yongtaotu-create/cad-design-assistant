@@ -1,0 +1,9 @@
+{
+  "run_directory": "C:\\absolute\\trial-run-directory",
+  "reviewer": "填写实际检查人",
+  "sheet_numbers": {"passed": false, "notes": "填写图签图号正确、完整的页面检查记录"},
+  "fonts": {"passed": false, "notes": "填写字体、乱码和缺字检查记录"},
+  "order": {"passed": false, "notes": "填写预期顺序和实际顺序检查记录"},
+  "content": {"passed": false, "notes": "填写完整性、错位和裁切检查记录"},
+  "configuration_and_paper": {"passed": false, "notes": "填写打印样式、设备、纸张和尺寸检查记录"}
+}

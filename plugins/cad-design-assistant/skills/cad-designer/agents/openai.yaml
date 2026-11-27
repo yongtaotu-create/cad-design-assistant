@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD 设计助手"
+  short_description: "复用本机 CAD 与天正工具，按项目进行绘图、局部修改和证据检查"
+  default_prompt: "使用 $cad-designer 核对本机环境与当前项目，再按已有资料开展绘图或修改。"
